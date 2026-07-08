@@ -1,0 +1,1 @@
+Aprendizados e testes do curso https://pycodebr.com.br/ia-master/
